@@ -1,0 +1,6 @@
+*.csv
+*.zip
+*.pdf
+*.docx
+__pycache__/
+*.png
